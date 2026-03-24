@@ -63,4 +63,4 @@ Check out the MoodVault experience in action:
 - [x] Local caching for minted NFTs.
 - [x] 100% test coverage for core logic.
 
-Built by Antigravity 🚀
+Built by Ayush 🚀
